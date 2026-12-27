@@ -40,7 +40,7 @@ I also stayed consistent with lifting this year, going 3x a week. We did switch 
 
 While there are more people at this gym, its been great overall. I look forward to the gym at this point, and if I dont go, or at least get my body moving, I feel it. I hit some decent numbers this year too. 205lbs on the bench is the most I've ever benched and Im not far off a 300lbs squat. This year will be more bench, deadlifting, and also working on increasing my farmers carry weight. Right now its at 50lbs per hand but I want it to go as high as I can as I have been reading that grip strength is a good indicator of long term mortality and how life will be when I'm older. I also intend to do at least one unassisted pull up. 
 
-I also started a GLP1, which I dont know why I waited. I mean I do. Its because this shit isn't covered by insurance and its $150 a month. Thats not nothing, especially in a city like Nashville which is expensive for no good reason. I took the first dose on 10/30. On that day I weighed 284, and now as of 12/26 I am at 275. Not as dramatic as others but I've been intentional about protein intake, lifting, and making sure that this is slower than average because my endocrinologist has told me slow and steady weight loss sticks versus fast weight loss that bounces back. But the fact I am down in the 270s, which I havent seen for years, is such a win. The number on the scale isn't everything either. I also track my body composition with a tape measure every often and am starting to see results there. My next measurement date will be January 1st and I expect to see more positive results then.
+I started a GLP1, which I dont know why I waited. I mean I do. Its because this shit isn't covered by insurance and its $150 a month. Thats not nothing, especially in a city like Nashville which is expensive for no good reason. I took the first dose on 10/30. On that day I weighed 284, and now as of 12/26 I am at 275. Not as dramatic as others but I've been intentional about protein intake, lifting, and making sure that this is slower than average because my endocrinologist has told me slow and steady weight loss sticks versus fast weight loss that bounces back. But the fact I am down in the 270s, which I havent seen for years, is such a win. The number on the scale isn't everything either. I also track my body composition with a tape measure every often and am starting to see results there. My next measurement date will be January 1st and I expect to see more positive results then.
 
 ### Books in 2026
 
@@ -50,7 +50,7 @@ I read 38 books, with one currently in progress. I read the entire Dungeon Crawl
 
 A few other books I read that I loved:
 
-- "The Moon Is Down" by John Steinbeck. A short novella about a town that gets occupied and how they subtlely resist. Quick but thoughprovoking.
+- "The Moon Is Down" by John Steinbeck. A short novella about a town that gets occupied and how they subtlely resist. Quick but thoughtprovoking.
 - "Three Roads to Gettysburg" by Tim McGrath. The story of Abraham Lincoln, George Meade, and Robert E. Lee and how Gettysburg is where their fates all converaged. I love history, and learning about the Civil War so this was an easy read for me.-
 - "The Gales of November" by John U. Bacon. The story of the Edmund Fitzgerald. Strong narrative form, weaves in so many stories about the crew, the ship, and of course the song by Gordon Lightfoot.
 - "No Country From Old Men" by Cormac McCarthy. I had no idea what to expect and when I was done I just had to sit there for a bit. 
