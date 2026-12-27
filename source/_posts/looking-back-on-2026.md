@@ -7,6 +7,7 @@ description: A look back on my 2026
 cover_image: /assets/img/post-cover-image-2.png
 categories: [life, year-in-review]
 published: true
+atUri: at://did:plc:6qkqppcvfw5ngci5mvlzlfue/site.standard.document/3n5mlj5jact23
 ---
 
 What a year. From the software engineering industry getting turned upside down to medical studies and more, this was an interesting year to say the least. 
