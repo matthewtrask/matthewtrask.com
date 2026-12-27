@@ -51,7 +51,7 @@ I read 38 books, with one currently in progress. I read the entire Dungeon Crawl
 A few other books I read that I loved:
 
 - "The Moon Is Down" by John Steinbeck. A short novella about a town that gets occupied and how they subtlely resist. Quick but thoughtprovoking.
-- "Three Roads to Gettysburg" by Tim McGrath. The story of Abraham Lincoln, George Meade, and Robert E. Lee and how Gettysburg is where their fates all converaged. I love history, and learning about the Civil War so this was an easy read for me.-
+- "Three Roads to Gettysburg" by Tim McGrath. The story of Abraham Lincoln, George Meade, and Robert E. Lee and how Gettysburg is where their fates all converaged. I love history, and learning about the Civil War so this was an easy read for me.
 - "The Gales of November" by John U. Bacon. The story of the Edmund Fitzgerald. Strong narrative form, weaves in so many stories about the crew, the ship, and of course the song by Gordon Lightfoot.
 - "No Country From Old Men" by Cormac McCarthy. I had no idea what to expect and when I was done I just had to sit there for a bit. 
 - "Bird By Bird" by Anne Lamott. A phrase from her dad helping her brother get through a project about birds turns into life advice. Recommended by Daniel Pink and it was fantastic. 
