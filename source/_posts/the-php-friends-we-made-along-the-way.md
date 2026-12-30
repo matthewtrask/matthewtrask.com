@@ -1,9 +1,9 @@
 ---
 extends: _layouts.post
 section: content
-title: I owe my life to PHP
+title: The PHP friends we made along the way
 date: 2026-12-29
-description: PHP gave me an opportunity when nothing else was available to me.
+description: PHP gave me the greatest opportunity of all - meeting some amazing people throughout my career. 
 cover_image: /assets/img/post-cover-image-2.png
 categories: [life, career, software]
 published: true
