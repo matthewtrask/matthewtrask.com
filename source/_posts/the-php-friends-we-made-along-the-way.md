@@ -7,6 +7,7 @@ description: PHP gave me the greatest opportunity of all - meeting some amazing 
 cover_image: /assets/img/post-cover-image-2.png
 categories: [life, career, software]
 published: true
+atUri: at://did:plc:6qkqppcvfw5ngci5mvlzlfue/site.standard.document/3n5u5w3vxyd23
 ---
 
 Back in 2016, I did a quick 24 hour trip up to New York City to help celebrate my friend Ben Edmunds getting married. He and his now wife Patty were throwing a party up at some place in Manhattan and somehow I was invited. Why? It's all because of the PHP community. It turned out to be whirlwind day that involved a fuck load of day drinking, night drinking, and almost ending in a fight between Phil Sturgeon and a hot dog cart vendor. I wouldn't trade it for the world. 
