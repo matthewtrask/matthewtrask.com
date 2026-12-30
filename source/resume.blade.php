@@ -262,7 +262,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
             <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400">
                 Last updated {{ date('F Y') }}
             </p>
-            <a href="mailto:mjftrask@gmail.com" class="font-mono text-[12px] text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">
+            <a href="mailto:me@matthewtrask.com" class="font-mono text-[12px] text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">
                 get in touch →
             </a>
         </div>
