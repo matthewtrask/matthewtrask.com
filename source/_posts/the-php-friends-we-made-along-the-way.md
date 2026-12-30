@@ -38,7 +38,7 @@ I'm incredibly lucky to have crossed paths with the people who make this communi
 
 Most importantly I had the absolute pleasure of knowing Ryan Weaver, and what a force he was. 
 
-The best part though is that these friendships have evolved beyond the code and the community. PHP was the common bond for us to come together. Among some of those people I've found a love of teaching, photography, cycling, weight lifting, reading, drinking, more drinking, day drinking, night drinking, conference drinking, taking over the un-conference room to do Slide Deck Roulette, raising money when someone needed help, and having a couch to crash on when I decide that I am going to NYC for 24 hours to go to a party in Manhattan. These are the memories I cherish, these are the memories I am gratiful for. 
+The best part though is that these friendships have evolved beyond the code and the community. PHP was the common bond for us to come together. Among some of those people I've found a love of teaching, photography, cycling, weight lifting, reading, drinking, more drinking, day drinking, night drinking, morning drinking, conference drinking, taking over the un-conference room to do Slide Deck Roulette, raising money when someone needed help, and having a couch to crash on when I decide that I am going to NYC for 24 hours to go to a party in Manhattan. These are the memories I cherish, these are the memories I am gratiful for. 
 
 #### We will always need community 
 
