@@ -12,7 +12,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
             <span class="font-mono text-[11px] uppercase tracking-widest text-cyan-600 dark:text-cyan-400">/resume</span>
             <h1 class="font-sans font-bold text-gray-950 dark:text-gray-50 text-2xl tracking-tight mt-3">Matt Trask</h1>
             <p class="font-mono text-[13px] text-gray-500 dark:text-gray-400 mt-1">Senior Software Engineer & Team Lead</p>
-            <div class="flex flex-wrap items-center gap-4 font-mono text-[12px] text-gray-400 dark:text-gray-600 mt-3">
+            <div class="flex flex-wrap items-center gap-4 font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-3">
                 <span>Nashville, TN</span>
                 <span>·</span>
                 <a href="mailto:mjftrask@gmail.com" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">mjftrask@gmail.com</a>
@@ -29,7 +29,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
 
             {{-- Profile --}}
             <section id="profile">
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Profile</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Profile</h2>
                 <p class="font-serif text-[18px] text-gray-700 dark:text-gray-300 leading-[1.85]">
                     I am a passionate open source software engineer and team leader who loves improving old code bases and mentoring junior software engineers. I've scaled APIs to handle tens of millions of calls per day, led engineering teams, collaborated with fellow seniors &amp; leads on mission critical systems and mentored dozens of young engineers to help them achieve their professional goals. My work includes conference presentations, hosting podcasts, open source projects, and written articles to share knowledge and help others grow in their career.
                 </p>
@@ -37,7 +37,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
 
             {{-- Skills --}}
             <section id="skills">
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Skills</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Skills</h2>
                 <div class="flex flex-wrap gap-2">
                     @php
                         $skills = [
@@ -59,7 +59,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
 
             {{-- Experience --}}
             <section id="experience">
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-8">Experience</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-8">Experience</h2>
                 <div class="space-y-12">
 
                     @php
@@ -153,9 +153,9 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
                                     <span class="font-sans font-semibold text-[15px] text-gray-900 dark:text-gray-100">{{ $job['title'] }}</span>
                                     <span class="font-sans text-[15px] text-gray-500 dark:text-gray-400">, {{ $job['company'] }}</span>
                                 </div>
-                                <span class="font-mono text-[11px] text-gray-400 dark:text-gray-600">{{ $job['location'] }}</span>
+                                <span class="font-mono text-[11px] text-gray-500 dark:text-gray-400">{{ $job['location'] }}</span>
                             </div>
-                            <p class="font-mono text-[11px] text-gray-400 dark:text-gray-600 mb-4">{{ $job['dates'] }}</p>
+                            <p class="font-mono text-[11px] text-gray-500 dark:text-gray-400 mb-4">{{ $job['dates'] }}</p>
                             <ul class="space-y-2">
                                 @foreach ($job['bullets'] as $bullet)
                                     <li class="flex gap-3">
@@ -172,7 +172,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
 
             {{-- Community --}}
             <section id="community">
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-8">Community</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-8">Community</h2>
                 <div class="space-y-10">
 
                     <div>
@@ -194,7 +194,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
                             @endphp
                             @foreach ($talks as $talk)
                                 <div class="flex items-baseline gap-4 py-1.5 border-b border-gray-100 dark:border-gray-900 last:border-0">
-                                    <span class="font-mono text-[11px] text-gray-400 dark:text-gray-600 w-[140px] flex-shrink-0">{{ $talk['conf'] }}</span>
+                                    <span class="font-mono text-[11px] text-gray-500 dark:text-gray-400 w-[140px] flex-shrink-0">{{ $talk['conf'] }}</span>
                                     <span class="font-mono text-[10px] uppercase tracking-wide text-cyan-600 dark:text-cyan-500 w-[52px] flex-shrink-0">{{ $talk['type'] }}</span>
                                     <span class="font-serif text-[15px] text-gray-700 dark:text-gray-300">{{ $talk['title'] }}</span>
                                 </div>
@@ -215,7 +215,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
                             @foreach ($orgs as $org)
                                 <div class="flex items-baseline gap-4">
                                     <span class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100 w-[140px] flex-shrink-0">{{ $org['name'] }}</span>
-                                    <span class="font-mono text-[11px] text-gray-400 dark:text-gray-600">{{ $org['type'] }}</span>
+                                    <span class="font-mono text-[11px] text-gray-500 dark:text-gray-400">{{ $org['type'] }}</span>
                                 </div>
                             @endforeach
                         </div>
@@ -234,10 +234,10 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
 
             {{-- Education --}}
             <section id="education">
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Education</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Education</h2>
                 <div class="flex flex-wrap items-baseline justify-between gap-2">
                     <span class="font-sans font-semibold text-[15px] text-gray-900 dark:text-gray-100">General Studies, Georgia Perimeter College</span>
-                    <span class="font-mono text-[11px] text-gray-400 dark:text-gray-600">Dunwoody, GA</span>
+                    <span class="font-mono text-[11px] text-gray-500 dark:text-gray-400">Dunwoody, GA</span>
                 </div>
             </section>
 
@@ -245,7 +245,7 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
 
         {{-- Footer actions --}}
         <div class="mt-16 pt-8 border-t border-gray-100 dark:border-gray-900 flex items-center justify-between">
-            <p class="font-mono text-[12px] text-gray-400 dark:text-gray-600">
+            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400">
                 Last updated {{ date('F Y') }}
             </p>
             <a href="mailto:mjftrask@gmail.com" class="font-mono text-[12px] text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">

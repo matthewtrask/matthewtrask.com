@@ -36,7 +36,7 @@
         @endphp
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            @foreach ($categories as $category)
+            @foreach ($categories->filter(fn ($c) => $c->posts($posts)->count() > 0) as $category)
                 @php
                     $slug   = $category->getFilename();
                     $key    = $assignment[$slug] ?? $keys[abs(crc32($slug)) % count($keys)];
@@ -61,7 +61,7 @@
                     </p>
 
                     {{-- Post count --}}
-                    <span class="font-mono text-[11px] text-gray-400 dark:text-gray-600">
+                    <span class="font-mono text-[11px] text-gray-500 dark:text-gray-400">
                         {{ $count }} {{ $count === 1 ? 'post' : 'posts' }}
                     </span>
 

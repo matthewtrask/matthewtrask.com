@@ -4,6 +4,7 @@
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/.claude/worktrees/determined-rhodes/listeners" isTestSource="false" packagePrefix="App\Listeners\" />
       <sourceFolder url="file://$MODULE_DIR$/listeners" isTestSource="false" packagePrefix="App\Listeners\" />
+      <sourceFolder url="file://$MODULE_DIR$/console" isTestSource="false" packagePrefix="App\Console\" />
       <excludeFolder url="file://$MODULE_DIR$/vendor/carbonphp/carbon-doctrine-types" />
       <excludeFolder url="file://$MODULE_DIR$/vendor/composer" />
       <excludeFolder url="file://$MODULE_DIR$/vendor/dflydev/dot-access-data" />

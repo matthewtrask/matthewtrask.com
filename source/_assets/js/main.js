@@ -1,12 +1,3 @@
-window.axios = require('axios');
-import Alpine from "alpinejs";
-import Fuse from "fuse.js";
-
-window.Fuse = Fuse;
-window.Alpine = Alpine;
-
-Alpine.start();
-
 import hljs from 'highlight.js/lib/core';
 
 // Syntax highlighting

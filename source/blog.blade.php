@@ -5,7 +5,7 @@
 
         <div class="flex items-baseline justify-between mb-16">
             <h1 class="font-sans font-bold text-gray-950 dark:text-gray-50 text-xl tracking-tight">Writing</h1>
-            <a href="/categories" class="font-mono text-[12px] text-gray-400 dark:text-gray-600 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">browse topics →</a>
+            <a href="/categories" class="font-mono text-[12px] text-gray-500 dark:text-gray-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">browse topics →</a>
         </div>
 
         @php
@@ -26,7 +26,7 @@
                         @foreach ($yearPosts as $post)
                             <article class="group py-3.5 -mx-3 px-3 rounded-lg transition-colors duration-100 hover:bg-white dark:hover:bg-gray-900/60">
                                 <div class="flex items-start gap-6 sm:gap-8">
-                                    <time class="font-mono text-[12px] text-gray-400 dark:text-gray-600 tabular-nums flex-shrink-0 w-[52px] mt-[3px]">
+                                    <time class="font-mono text-[12px] text-gray-500 dark:text-gray-400 tabular-nums flex-shrink-0 w-[52px] mt-[3px]">
                                         {{ date('M d', $post->date) }}
                                     </time>
                                     <div class="flex-1">

@@ -58,7 +58,7 @@
                 <h2 class="font-sans font-bold text-[15px] text-gray-950 dark:text-gray-50 tracking-tight mb-6">By Category</h2>
 
                 <div class="space-y-8">
-                    @foreach ($categories as $category)
+                    @foreach ($categories->filter(fn ($c) => $c->posts($posts)->count() > 0) as $category)
                         @php
                             $slug   = $category->getFilename();
                             $key    = $assignment[$slug] ?? $keys[abs(crc32($slug)) % count($keys)];
@@ -73,7 +73,7 @@
                                 <span class="font-mono text-[12px] uppercase tracking-widest {{ $colors['text'] }}">
                                     {{ $category->title }}
                                 </span>
-                                <span class="font-mono text-[11px] text-gray-400 dark:text-gray-600">
+                                <span class="font-mono text-[11px] text-gray-500 dark:text-gray-400">
                                     · {{ $count }} {{ $count === 1 ? 'post' : 'posts' }}
                                 </span>
                             </div>
@@ -90,7 +90,7 @@
 
         {{-- RSS primer --}}
         <div class="mt-16 pt-8 border-t border-gray-100 dark:border-gray-900">
-            <p class="font-mono text-[12px] text-gray-400 dark:text-gray-600 leading-relaxed">
+            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 leading-relaxed">
                 New to RSS?
                 <a href="https://aboutfeeds.com" target="_blank" rel="noopener"
                    class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">

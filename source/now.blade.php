@@ -10,13 +10,13 @@ description: What I'm currently focused on.
         <div class="mb-14">
             <span class="font-mono text-[11px] uppercase tracking-widest text-cyan-600 dark:text-cyan-400">/now</span>
             <h1 class="font-sans font-bold text-gray-950 dark:text-gray-50 text-xl tracking-tight mt-3">What I'm doing now</h1>
-            <p class="font-mono text-[12px] text-gray-400 dark:text-gray-600 mt-2">Updated {{ date('F Y') }} · Nashville, TN</p>
+            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-2">Updated {{ date('F Y') }} · Nashville, TN</p>
         </div>
 
         <div class="space-y-14 max-w-2xl">
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Working on</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Working on</h2>
                 <div class="font-serif text-[18px] text-gray-700 dark:text-gray-300 leading-[1.85] space-y-4">
                     <p>
                         <!-- Replace with what you're currently building/working on -->
@@ -26,11 +26,11 @@ description: What I'm currently focused on.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Reading</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Reading</h2>
                 <div class="space-y-3">
                     <!-- Replace with what you're reading -->
                     <div class="flex items-baseline gap-4">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 flex-shrink-0">book</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 flex-shrink-0">book</span>
                         <span class="font-serif text-[17px] text-gray-700 dark:text-gray-300">
                             <em>Dungeon Crawler Carl</em> —  Matt Dinniman
                         </span>
@@ -39,7 +39,7 @@ description: What I'm currently focused on.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Learning</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Learning</h2>
                 <div class="font-serif text-[18px] text-gray-700 dark:text-gray-300 leading-[1.85] space-y-4">
                     <p>
                         <!-- Replace with what you're learning/exploring -->
@@ -49,16 +49,16 @@ description: What I'm currently focused on.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Listening to</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Listening to</h2>
                 <div class="space-y-3">
                     <div class="flex items-baseline gap-4">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 flex-shrink-0">album</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 flex-shrink-0">album</span>
                         <span class="font-serif text-[17px] text-gray-700 dark:text-gray-300">
                             <em>Rubber Soul</em> — Soulive
                         </span>
                     </div>
                     <div class="flex items-baseline gap-4">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 flex-shrink-0">album</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 flex-shrink-0">album</span>
                         <span class="font-serif text-[17px] text-gray-700 dark:text-gray-300">
                             <em>Abbey Road</em> — The Beatles
                         </span>
@@ -67,17 +67,17 @@ description: What I'm currently focused on.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-5">Playing</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">Playing</h2>
                 <div class="space-y-3">
                     <!-- Replace with what you're listening to -->
                     <div class="flex items-baseline gap-4">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 flex-shrink-0">mobile game</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 flex-shrink-0">mobile game</span>
                         <span class="font-serif text-[17px] text-gray-700 dark:text-gray-300">
                             <em>Star Wars: Galaxy of Heroes</em>
                         </span>
                     </div>
                     <div class="flex items-baseline gap-4">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 flex-shrink-0">playstation</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 flex-shrink-0">playstation</span>
                         <span class="font-serif text-[17px] text-gray-700 dark:text-gray-300">
                             <em>Battlefield 6</em>
                         </span>
@@ -88,7 +88,7 @@ description: What I'm currently focused on.
         </div>
 
         <div class="mt-16 pt-8 border-t border-gray-100 dark:border-gray-900">
-            <p class="font-mono text-[12px] text-gray-400 dark:text-gray-600">
+            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400">
                 This is a <a href="https://nownownow.com/about" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">/now page</a>. Everyone should have one.
             </p>
         </div>

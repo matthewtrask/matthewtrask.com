@@ -31,7 +31,7 @@ had foreign keys on the tables for data integrity. There are few foreign keys in
 We should also be documenting code styling and guidelines. It keeps the team on the same page in a human readable way. Absolutely set this up for Claude as well, but there should be a 
 human readable wiki as well, not in the codebase but somewhere else that is constantly updated. 
 
-Documentating is not just limited to coding style guidelines, and code overviews. You can use this to document the software lifecycle for your team. What happens after a PR gets the required
+Documenting is not just limited to coding style guidelines, and code overviews. You can use this to document the software lifecycle for your team. What happens after a PR gets the required
 approvals? What happens after QA? If I need SRE/Ops to sign off, who does that and how do I signal that to them? These things being documented make your new team members
 feel less like they are in the deep end of the pool without any floaties. It makes them feel more comfortable in the first few weeks, which is always chaotic and stressful for new people.
 

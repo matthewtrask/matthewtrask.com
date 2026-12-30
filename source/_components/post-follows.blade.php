@@ -21,7 +21,7 @@
 
 @if ($followed->isNotEmpty())
     <div class="mt-8 border-l-2 border-gray-200 dark:border-gray-800 pl-4 py-1">
-        <span class="font-mono text-[11px] uppercase tracking-wide text-gray-400 dark:text-gray-600 block mb-1.5">
+        <span class="font-mono text-[11px] uppercase tracking-wide text-gray-500 dark:text-gray-400 block mb-1.5">
             follows
         </span>
         @foreach ($followed as $post)

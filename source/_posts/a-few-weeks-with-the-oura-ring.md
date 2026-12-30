@@ -3,7 +3,7 @@ extends: _layouts.post
 section: content
 title: A few weeks with the Oura Ring and my visit to the Mayo Clinic
 date: 2026-10-12
-description: It's been a few weeks with the Oura Ring so here are some thoughts on the wearble, the clinic, and whats next. 
+description: It's been a few weeks with the Oura Ring so here are some thoughts on the wearable, the clinic, and whats next. 
 cover_image: /assets/img/post-cover-image-2.png
 categories: [life, fitness, wearable]
 follows: [congential-adrenal-hyperplasia]

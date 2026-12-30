@@ -10,15 +10,15 @@ description: How this site is built, what it runs on, and the tools behind it.
         <div class="mb-14">
             <span class="font-mono text-[11px] uppercase tracking-widest text-cyan-600 dark:text-cyan-400">/colophon</span>
             <h1 class="font-sans font-bold text-gray-950 dark:text-gray-50 text-xl tracking-tight mt-3">How this site is made</h1>
-            <p class="font-mono text-[12px] text-gray-400 dark:text-gray-600 mt-2">The tools, stack, and decisions behind matthewtrask.com.</p>
+            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-2">The tools, stack, and decisions behind matthewtrask.com.</p>
         </div>
 
         <div class="space-y-14 max-w-2xl">
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-6">Generator</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">Generator</h2>
                 <div class="flex gap-6">
-                    <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">engine</span>
+                    <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">engine</span>
                     <div>
                         <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">
                             <a href="https://jigsaw.tighten.com" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">Jigsaw</a>
@@ -31,10 +31,10 @@ description: How this site is built, what it runs on, and the tools behind it.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-6">Styling</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">Styling</h2>
                 <div class="space-y-5">
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">css</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">css</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">
                                 <a href="https://tailwindcss.com" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">Tailwind CSS v3</a>
@@ -45,7 +45,7 @@ description: How this site is built, what it runs on, and the tools behind it.
                         </div>
                     </div>
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">fonts</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">fonts</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">Syne · Source Serif 4 · JetBrains Mono</p>
                             <p class="font-serif text-[16px] text-gray-500 dark:text-gray-500 leading-relaxed mt-1">
@@ -54,7 +54,7 @@ description: How this site is built, what it runs on, and the tools behind it.
                         </div>
                     </div>
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">colors</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">colors</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">Cyan accent · Gray scale</p>
                             <p class="font-serif text-[16px] text-gray-500 dark:text-gray-500 leading-relaxed mt-1">
@@ -70,7 +70,7 @@ description: How this site is built, what it runs on, and the tools behind it.
                         </div>
                     </div>
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">type scale</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">type scale</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">Custom 6-step scale</p>
                             <p class="font-serif text-[16px] text-gray-500 dark:text-gray-500 leading-relaxed mt-1">
@@ -90,10 +90,10 @@ description: How this site is built, what it runs on, and the tools behind it.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-6">Assets</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">Assets</h2>
                 <div class="space-y-5">
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">build</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">build</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">Laravel Mix (Webpack)</p>
                             <p class="font-serif text-[16px] text-gray-500 dark:text-gray-500 leading-relaxed mt-1">
@@ -102,7 +102,7 @@ description: How this site is built, what it runs on, and the tools behind it.
                         </div>
                     </div>
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">syntax</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">syntax</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">
                                 <a href="https://highlightjs.org" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">highlight.js</a>
@@ -116,10 +116,10 @@ description: How this site is built, what it runs on, and the tools behind it.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-6">Deployment</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">Deployment</h2>
                 <div class="space-y-5">
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">ci</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">ci</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">GitHub Actions</p>
                             <p class="font-serif text-[16px] text-gray-500 dark:text-gray-500 leading-relaxed mt-1">
@@ -128,7 +128,7 @@ description: How this site is built, what it runs on, and the tools behind it.
                         </div>
                     </div>
                     <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600 w-[70px] flex-shrink-0 mt-0.5">host</span>
+                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[70px] flex-shrink-0 mt-0.5">host</span>
                         <div>
                             <p class="font-sans text-[15px] font-medium text-gray-900 dark:text-gray-100">Vercel</p>
                             <p class="font-serif text-[16px] text-gray-500 dark:text-gray-500 leading-relaxed mt-1">
@@ -140,7 +140,7 @@ description: How this site is built, what it runs on, and the tools behind it.
             </section>
 
             <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-400 dark:text-gray-600 mb-6">Features</h2>
+                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">Features</h2>
                 <div class="space-y-3">
                     @php
                         $features = [
@@ -164,7 +164,7 @@ description: How this site is built, what it runs on, and the tools behind it.
         </div>
 
         <div class="mt-16 pt-8 border-t border-gray-100 dark:border-gray-900">
-            <p class="font-mono text-[12px] text-gray-400 dark:text-gray-600">
+            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400">
                 Source available on <a href="https://github.com/matthewtrask/matthewtrask.com" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">GitHub</a>.
             </p>
         </div>

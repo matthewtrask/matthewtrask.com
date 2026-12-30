@@ -4,8 +4,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="canonical" href="{{ $page->getUrl() }}">
-    <meta name="description" content="{{ $page->description }}">
+    <meta name="description" content="{{ $page->description ?? $page->siteDescription }}">
     <title>{{ $page->title ?  $page->title . ' | ' : '' }}{{ $page->siteName }}</title>
+
+    {{-- Set theme before first paint to avoid a light-mode flash --}}
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
 
     {{-- Fonts: Syne (headings/brand), Source Serif 4 (body), JetBrains Mono (labels) --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,11 +30,10 @@
     <meta property="og:description" content="{{ $page->description ?? $page->siteDescription }}">
     <meta property="og:url" content="{{ $page->getUrl() }}">
 
-    {{-- Bluesky / Open Graph card --}}
-    <meta name="og:card" content="summary">
-    <meta name="og:site" content="@matthewtrask.com">
-    <meta name="og:title" content="{{ $page->title ? $page->title . ' | ' . $page->siteName : $page->siteName }}">
-    <meta name="og:description" content="{{ $page->description ?? $page->siteDescription }}">
+    {{-- Twitter / X card (Bluesky and others read Open Graph above) --}}
+    <meta name="twitter:card" content="@yield('twitter_card', 'summary')">
+    <meta name="twitter:title" content="{{ $page->title ? $page->title . ' | ' . $page->siteName : $page->siteName }}">
+    <meta name="twitter:description" content="{{ $page->description ?? $page->siteDescription }}">
 
     {{-- RSS autodiscovery — feed readers pick this up automatically --}}
     <link rel="alternate" type="application/rss+xml" title="{{ $page->siteName }}" href="{{ $page->baseUrl }}/blog/feed.xml">
@@ -52,6 +58,8 @@
     @yield('meta')
 </head>
 <body class="antialiased bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-200 font-sans">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:px-3 focus:py-2 focus:rounded focus:bg-white focus:text-gray-900 dark:focus:bg-gray-900 dark:focus:text-gray-100 font-mono text-[13px]">Skip to content</a>
 
 {{-- Signature gradient bar --}}
 <div class="h-[2px] bg-gradient-to-r from-cyan-500 via-blue-500 to-indigo-500"></div>
@@ -104,7 +112,7 @@
 </header>
 
 {{-- Main Content --}}
-<main>
+<main id="main">
     @yield('body')
 </main>
 
@@ -112,21 +120,21 @@
 <footer class="border-t border-gray-100 dark:border-gray-900 mt-24">
     <div class="max-w-3xl mx-auto px-6 py-8 space-y-4">
         <div class="flex justify-between items-center">
-            <span class="font-mono text-xs text-gray-400 dark:text-gray-600">
+            <span class="font-mono text-xs text-gray-500 dark:text-gray-400">
                 &copy; {{ date('Y') }} Matthew Trask
             </span>
             <div class="flex items-center gap-4 font-mono text-xs">
-                <a href="https://github.com/matthewtrask" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">github</a>
-                <a href="https://bsky.app/profile/matthewtrask.com" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">bluesky</a>
-                <a href="https://www.linkedin.com/in/matthew-trask/" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">linkedin</a>
-                <a href="/feeds" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">rss</a>
+                <a href="https://github.com/matthewtrask" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">github</a>
+                <a href="https://bsky.app/profile/matthewtrask.com" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">bluesky</a>
+                <a href="https://www.linkedin.com/in/matthew-trask/" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">linkedin</a>
+                <a href="/feeds" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">rss</a>
             </div>
         </div>
         <div class="flex items-center gap-4 font-mono text-xs">
-            <a href="/now" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/now</a>
-            <a href="/uses" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/uses</a>
-            <a href="/colophon" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/colophon</a>
-            <a href="/resume" class="text-gray-400 dark:text-gray-600 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/resume</a>
+            <a href="/now" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/now</a>
+            <a href="/uses" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/uses</a>
+            <a href="/colophon" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/colophon</a>
+            <a href="/resume" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/resume</a>
         </div>
     </div>
 </footer>
@@ -134,13 +142,6 @@
 <script>
     const themeToggle = document.getElementById('theme-toggle');
     const html = document.documentElement;
-
-    const savedTheme = localStorage.getItem('theme');
-    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-    if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
-        html.classList.add('dark');
-    }
 
     themeToggle?.addEventListener('click', () => {
         html.classList.toggle('dark');

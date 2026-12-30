@@ -60,7 +60,7 @@
 
 @if ($related->isNotEmpty())
     <nav class="mt-20 pt-10 border-t border-gray-200 dark:border-gray-800">
-        <h2 class="font-mono text-[12px] text-gray-400 dark:text-gray-600 tracking-wide mb-2">
+        <h2 class="font-mono text-[12px] text-gray-500 dark:text-gray-400 tracking-wide mb-2">
             keep reading
         </h2>
         @foreach ($related as $post)

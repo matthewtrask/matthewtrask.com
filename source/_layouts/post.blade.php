@@ -1,5 +1,7 @@
 @extends('_layouts.main')
 
+@section('twitter_card', 'summary_large_image')
+
 @section('meta')
     {{-- Article-specific Open Graph --}}
     <meta property="og:type" content="article">
@@ -13,6 +15,7 @@
     <meta property="og:image"        content="{{ $page->baseUrl }}/assets/og/{{ $page->getFilename() }}.png">
     <meta property="og:image:width"  content="1200">
     <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="{{ $page->baseUrl }}/assets/og/{{ $page->getFilename() }}.png">
 
     {{-- Per-category RSS autodiscovery --}}
     @if ($page->categories)
@@ -61,18 +64,18 @@
     <article class="max-w-2xl mx-auto px-6 py-20">
 
         {{-- Back link --}}
-        <a href="/blog" class="font-mono text-[12px] text-gray-400 dark:text-gray-600 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors mb-12 inline-block">
+        <a href="/blog" class="font-mono text-[12px] text-gray-500 dark:text-gray-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors mb-12 inline-block">
             ← writing
         </a>
 
         {{-- Post header --}}
         <header class="mb-14">
             <div class="flex items-center gap-3 mb-4">
-                <time class="font-mono text-[12px] text-gray-400 dark:text-gray-600 tracking-wide">
+                <time class="font-mono text-[12px] text-gray-500 dark:text-gray-400 tracking-wide">
                     {{ date('F j, Y', $page->date) }}
                 </time>
                 <span class="font-mono text-[12px] text-gray-300 dark:text-gray-700">·</span>
-                <span class="font-mono text-[12px] text-gray-400 dark:text-gray-600">
+                <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400">
                     {{ $page->getReadTime() }} min read
                 </span>
             </div>

@@ -12,7 +12,7 @@ atUri: at://did:plc:6qkqppcvfw5ngci5mvlzlfue/site.standard.document/3n5mlj5jact2
 
 What a year. From the software engineering industry getting turned upside down to medical studies and more, this was an interesting year to say the least. 
 
-### The software side of 2026, or rather how did my career fair in 2026
+### The software side of 2026, or rather how did my career fare in 2026
 
 I started this year at a company called Greater Good Health. It wasn't a great fit looking back, and I made a move and in March joined a company called Gymdesk. Much happier overall. As I made the move though, a tool called Claude Code ripped through the software industry at a lightning quick pace. I remember hearing rumors of this tool in late 2025 but I didnt have access to it yet. My only experience with AI-assisted development tools had been using the chat interface on Gemini and Copilot to help me with CSS. In December of 2025 I think Claude Code really stepped out of the darkness and by March it was on it's warpath. 
 
@@ -100,6 +100,6 @@ I aim to stay on the analog path as much as I can. I'm hoping for an OG iPod re-
 
 I also want to come up with a 5-year plan. I have never done one, because things tend to go sideways but its still good to have plans I guess. I'd like to know what comes next after my software career. It wont last forever, and with the increasing use of AI I have had many a sleepless night of thinking about whats next. I'd love to own a book store, a vinyl store, a coffee shop or a combination of them. Figuring out how to do them is the goal. 
 
-I also want to reconnect with old hobbies like hiking and photography. Really challenge myself with photography while exploring new areas is always fun. I just need to remember its fun when I feel like I have no idea what I am doing. 
+I also want to reconnect with old hobbies like hiking and photography. Really challenging myself with photography while exploring new areas is always fun. I just need to remember its fun when I feel like I have no idea what I am doing. 
 
 I think thats it. Hope your 2026 was a good one, and here's to a happy 2027, cheers!
