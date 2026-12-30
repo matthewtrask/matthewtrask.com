@@ -66,9 +66,23 @@ description: Matt Trask — Senior Software Engineer & Team Lead. PHP, Laravel, 
                         $jobs = [
                             [
                                 'title'    => 'Senior Software Engineer',
+                                'company'  => 'Gymdesk',
+                                'location' => 'Remote',
+                                'dates'    => 'March 2026 — Present',
+                                'bullets'  => [
+                                    'Led the Rhombus door-access integration end to end: fob enrollment, automatic check-in on tap, remote unlock from the members app, tap history, and access synced to business hours.',
+                                    'Extended door access to multi-location and franchise gyms with shared accounts, roaming members, EU-region support, and self-healing handling of rejected API keys.',
+                                    'Shipped TOTP two-factor login for gym managers, with recovery codes, trusted devices, audit events, per-account login limits, and new-device verification.',
+                                    'Hardened a legacy Zend Framework 1 app by moving writes off GET and enforcing CSRF on hundreds of routes, backed by a database-level guard and a CI test that blocks regressions.',
+                                    'Built the preferred-processor discount and account-plan repricing, and fixed payment races that double-confirmed or double-recorded charges.',
+                                    'Introduced Claude Code workflows for code review, QA triage, and test-coverage audits, plus Storybook with Chromatic visual review on every PR.',
+                                ],
+                            ],
+                            [
+                                'title'    => 'Senior Software Engineer',
                                 'company'  => 'Greater Good Health',
                                 'location' => 'Remote — Los Angeles',
-                                'dates'    => 'May 2025 — Present',
+                                'dates'    => 'May 2025 — Feb 2026',
                                 'bullets'  => [
                                     'Leveraged Lambdas to automate data file processing, increasing data integrity, removing manual interventions, and streamlined processing times.',
                                     'Integrated AWS Lambda with Salesforce Event Bus to ingest Change Data Capture (CDC) events, automating lead enrollment and reducing manual intervention.',
