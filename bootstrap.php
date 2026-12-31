@@ -19,8 +19,10 @@ use App\Listeners\GenerateIndex;
 use App\Listeners\GenerateOgImages;
 use App\Listeners\GenerateSitemap;
 use App\Listeners\GenerateTagFeeds;
+use App\Listeners\SyncPreviewPosts;
 use App\Listeners\ValidateRelatedPosts;
 
+$events->beforeBuild(SyncPreviewPosts::class);
 $events->beforeBuild(GenerateCategoryPages::class);
 $events->beforeBuild(ValidateRelatedPosts::class);
 
@@ -29,10 +31,12 @@ $events->afterBuild(GenerateIndex::class);
 $events->afterBuild(GenerateOgImages::class);
 
 $events->afterCollections(function ($jigsaw) {
-    $jigsaw->getCollection('posts')->each(function ($post) {
-        $wordCount = str_word_count(strip_tags($post->getContent() ?? ''));
-        $post->put('readTime', max(1, (int) ceil($wordCount / 200)));
-    });
+    foreach (['posts', 'previews'] as $collection) {
+        $jigsaw->getCollection($collection)->each(function ($post) {
+            $wordCount = str_word_count(strip_tags($post->getContent() ?? ''));
+            $post->put('readTime', max(1, (int) ceil($wordCount / 200)));
+        });
+    }
 });
 
 $events->afterBuild(GenerateTagFeeds::class);

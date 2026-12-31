@@ -11,6 +11,7 @@ class GenerateSitemap
     protected $exclude = [
         '/assets/*',
         '/photos/*',
+        '/preview/*',
         '/feeds/*',
         '/.well-known/*',
         '*/favicon.ico',

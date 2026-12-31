@@ -3,6 +3,10 @@
 @section('twitter_card', 'summary_large_image')
 
 @section('meta')
+    @if ($page->_meta->collectionName === 'previews')
+        <meta name="robots" content="noindex, nofollow">
+    @endif
+
     {{-- Article-specific Open Graph --}}
     <meta property="og:type" content="article">
     <meta property="article:published_time" content="{{ date('c', $page->date) }}">
@@ -67,6 +71,12 @@
         <a href="/blog" class="font-mono text-[12px] text-gray-500 dark:text-gray-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors mb-12 inline-block">
             ← writing
         </a>
+
+        @if ($page->_meta->collectionName === 'previews')
+            <div class="mb-10 px-4 py-3 rounded border border-amber-200 dark:border-amber-900 bg-amber-50 dark:bg-amber-950/30 font-mono text-[12px] text-amber-800 dark:text-amber-300">
+                Draft preview. This post isn't published yet, so please don't share the link.
+            </div>
+        @endif
 
         {{-- Post header --}}
         <header class="mb-14">

@@ -112,6 +112,7 @@ class MakePostCommand extends Command
             'cover_image: ' . $cover,
             'categories: [' . implode(', ', $categories) . ']',
             'published: ' . ($published ? 'true' : 'false'),
+            'preview: false',
             '---',
             '',
             '',

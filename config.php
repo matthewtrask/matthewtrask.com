@@ -19,6 +19,15 @@ return [
                 return $item->published !== false;
             },
         ],
+        // Unpublished posts with `preview: true`, copied in by SyncPreviewPosts.
+        // Built at an unlisted URL and kept out of every list, feed and the sitemap.
+        'previews' => [
+            'author' => 'Author Name',
+            'sort' => '-date',
+            'path' => function ($page) {
+                return 'preview/' . $page->getFilename() . '-' . substr(md5('preview:' . $page->getFilename()), 0, 8);
+            },
+        ],
         'categories' => [
             'path' => '/blog/categories/{filename}',
             'posts' => function ($page, $allPosts) {
