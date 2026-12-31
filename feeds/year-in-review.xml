@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Matthew Trask – year-in-review</title>
+        <link>https://matthewtrask.com</link>
+        <description>Posts in the "year-in-review" category from Matthew Trask</description>
+        <language>en-us</language>
+        <atom:link href="https://matthewtrask.com/feeds/year-in-review.xml" rel="self" type="application/rss+xml" />
+
+        <item>
+            <title>Looking back on 2026</title>
+            <link>https://matthewtrask.com/blog/looking-back-on-2026</link>
+            <guid isPermaLink="true">https://matthewtrask.com/blog/looking-back-on-2026</guid>
+            <description><![CDATA[A look back on my 2026]]></description>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+            <category>life</category>
+            <category>year-in-review</category>
+        </item>
+    </channel>
+</rss>

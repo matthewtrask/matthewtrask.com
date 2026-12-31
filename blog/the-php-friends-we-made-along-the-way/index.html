@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://matthewtrask.com/blog/the-php-friends-we-made-along-the-way">
+    <meta name="description" content="PHP gave me the greatest opportunity of all - meeting some amazing people throughout my career.">
+    <title>The PHP friends we made along the way | Matthew Trask</title>
+
+    
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/build/css/main.css?id=158b0cc6c7002c6f64dddb8cf074890e">
+    <script defer src="/assets/build/js/main.js?id=95db6f93dcdae8f7737f4cca7dc6228b"></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
+    
+    <meta property="og:site_name" content="Matthew Trask">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="The PHP friends we made along the way | Matthew Trask">
+    <meta property="og:description" content="PHP gave me the greatest opportunity of all - meeting some amazing people throughout my career.">
+    <meta property="og:url" content="https://matthewtrask.com/blog/the-php-friends-we-made-along-the-way">
+
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The PHP friends we made along the way | Matthew Trask">
+    <meta name="twitter:description" content="PHP gave me the greatest opportunity of all - meeting some amazing people throughout my career.">
+
+    
+    <link rel="me" href="https://github.com/matthewtrask">
+    <link rel="me" href="https://bsky.app/profile/matthewtrask.com">
+    <link rel="me" href="https://phpc.social/@matthewtrask">
+    <link rel="webmention" href="https://webmention.io/matthewtrask.com/webmention">
+
+    
+    <link rel="alternate" type="application/rss+xml" title="Matthew Trask" href="https://matthewtrask.com/blog/feed.xml">
+
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Matthew Trask",
+        "url": "https://matthewtrask.com",
+        "description": "Thoughts on PHP, Leadership, Community, and more.",
+        "author": {
+            "@type": "Person",
+            "name": "Matt Trask",
+            "url": "https://matthewtrask.com"
+        }
+    }
+    </script>
+
+    
+        
+    
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-12-29T00:00:00+00:00">
+    <meta property="article:author" content="Matt Trask">
+                        <meta property="article:tag" content="life">
+                    <meta property="article:tag" content="career">
+                    <meta property="article:tag" content="software">
+                <meta property="og:image"        content="https://matthewtrask.com/assets/og/the-php-friends-we-made-along-the-way.png">
+    <meta property="og:image:width"  content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:image" content="https://matthewtrask.com/assets/og/the-php-friends-we-made-along-the-way.png">
+
+    
+                        <link rel="alternate" type="application/rss+xml"
+                  title="Matthew Trask – life"
+                  href="https://matthewtrask.com/feeds/life.xml">
+                    <link rel="alternate" type="application/rss+xml"
+                  title="Matthew Trask – career"
+                  href="https://matthewtrask.com/feeds/career.xml">
+                    <link rel="alternate" type="application/rss+xml"
+                  title="Matthew Trask – software"
+                  href="https://matthewtrask.com/feeds/software.xml">
+            
+    
+            <link rel="alternate" type="application/json+atproto" href="at://did:plc:6qkqppcvfw5ngci5mvlzlfue/site.standard.document/3n5u5w3vxyd23">
+    
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "The PHP friends we made along the way",
+        "description": "PHP gave me the greatest opportunity of all - meeting some amazing people throughout my career.",
+        "url": "https://matthewtrask.com/blog/the-php-friends-we-made-along-the-way",
+        "datePublished": "2026-12-29T00:00:00+00:00",
+        "dateModified": "2026-12-29T00:00:00+00:00",
+        "author": {
+            "@type": "Person",
+            "name": "Matt Trask",
+            "url": "https://matthewtrask.com"
+        },
+        "publisher": {
+            "@type": "Person",
+            "name": "Matt Trask",
+            "url": "https://matthewtrask.com"
+        },
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://matthewtrask.com/blog/the-php-friends-we-made-along-the-way"
+        },
+        "image": "https://matthewtrask.com/assets/img/post-cover-image-2.png"    }
+    </script>
+</head>
+<body class="antialiased bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-200 font-sans">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:px-3 focus:py-2 focus:rounded focus:bg-white focus:text-gray-900 dark:focus:bg-gray-900 dark:focus:text-gray-100 font-mono text-[13px]">Skip to content</a>
+
+
+<div class="h-[2px] bg-gradient-to-r from-cyan-500 via-blue-500 to-indigo-500"></div>
+
+
+<header class="border-b border-gray-100 dark:border-gray-900">
+    <nav class="max-w-3xl mx-auto px-6 py-6">
+        <div class="flex items-center justify-between">
+
+            
+            <a href="/" class="group flex items-center gap-2">
+                <span class="font-sans font-bold text-[15px] tracking-tight text-gray-950 dark:text-gray-50">
+                    Matthew Trask
+                </span>
+                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 opacity-60 group-hover:opacity-100 transition-opacity duration-150 flex-shrink-0"></span>
+            </a>
+
+            
+            <div class="flex items-center gap-6">
+                <a href="/blog" class="relative font-mono text-[13px] text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-colors duration-150 group">
+                    writing
+                    <span class="absolute -bottom-0.5 left-0 right-0 h-px bg-cyan-400 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left"></span>
+                </a>
+                <a href="/categories" class="relative font-mono text-[13px] text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-colors duration-150 group">
+                    topics
+                    <span class="absolute -bottom-0.5 left-0 right-0 h-px bg-cyan-400 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left"></span>
+                </a>
+                <a href="/about" class="relative font-mono text-[13px] text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-colors duration-150 group">
+                    about
+                    <span class="absolute -bottom-0.5 left-0 right-0 h-px bg-cyan-400 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left"></span>
+                </a>
+                <a href="/feeds" class="relative font-mono text-[13px] text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-colors duration-150 group">
+                    rss
+                    <span class="absolute -bottom-0.5 left-0 right-0 h-px bg-cyan-400 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left"></span>
+                </a>
+                <button id="theme-toggle" class="text-gray-400 dark:text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors" aria-label="Toggle dark mode">
+                    
+                    <svg class="w-[17px] h-[17px] hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                    </svg>
+                    
+                    <svg class="w-[17px] h-[17px] dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+
+<main id="main">
+        <article class="h-entry max-w-2xl mx-auto px-6 py-20">
+
+        
+        <a class="u-url hidden" href="https://matthewtrask.com/blog/the-php-friends-we-made-along-the-way"></a>
+        <span class="p-author h-card hidden"><a class="p-name u-url" href="https://matthewtrask.com">Matt Trask</a></span>
+        <p class="p-summary hidden">PHP gave me the greatest opportunity of all - meeting some amazing people throughout my career.</p>
+        
+        <a href="/blog" class="font-mono text-[12px] text-gray-500 dark:text-gray-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors mb-12 inline-block">
+            ← writing
+        </a>
+
+        
+        
+        <header class="mb-14">
+            <div class="flex items-center gap-3 mb-4">
+                <time class="dt-published font-mono text-[12px] text-gray-500 dark:text-gray-400 tracking-wide" datetime="2026-12-29T00:00:00+00:00">
+                    December 29, 2026
+                </time>
+                <span class="font-mono text-[12px] text-gray-300 dark:text-gray-700">·</span>
+                <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400">
+                    7 min read
+                </span>
+            </div>
+
+            <h1 class="p-name font-sans font-bold text-3xl sm:text-[32px] text-gray-950 dark:text-gray-50 leading-tight tracking-tight mb-6">
+                The PHP friends we made along the way
+            </h1>
+
+                            <div class="flex flex-wrap gap-2">
+                                            <a href="/blog/categories/life"
+   class="inline-flex items-center px-2 py-0.5 rounded border font-mono text-[11px] uppercase tracking-wide hover:opacity-75 transition-opacity bg-cyan-50 dark:bg-cyan-950 text-cyan-700 dark:text-cyan-400 border-cyan-200 dark:border-cyan-800">life</a>
+                                            <a href="/blog/categories/career"
+   class="inline-flex items-center px-2 py-0.5 rounded border font-mono text-[11px] uppercase tracking-wide hover:opacity-75 transition-opacity bg-violet-50 dark:bg-violet-950 text-violet-700 dark:text-violet-400 border-violet-200 dark:border-violet-800">career</a>
+                                            <a href="/blog/categories/software"
+   class="inline-flex items-center px-2 py-0.5 rounded border font-mono text-[11px] uppercase tracking-wide hover:opacity-75 transition-opacity bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-400 border-sky-200 dark:border-sky-800">software</a>
+                                    </div>
+            
+                    </header>
+
+        
+        <div class="e-content prose prose-gray dark:prose-invert max-w-none post-content">
+            <p>Back in 2016, I did a quick 24 hour trip up to New York City to help celebrate my friend Ben Edmunds getting married. He and his now wife Patty were throwing a party up at some place in Manhattan and somehow I was invited. Why? It's all because of the PHP community. It turned out to be whirlwind day that involved a fuck load of day drinking, night drinking, and almost ending in a fight between Phil Sturgeon and a hot dog cart vendor. I wouldn't trade it for the world.</p>
+
+<p>I have these memories because of the PHP community, and as things are radically shifting in the programming world on the whole, I think its a good time to look back, express gratitude, and write about what this community has meant to me.</p>
+
+<h2>A career by luck, and good people</h2>
+
+<p>I'll spare you the origin story, as its long and boring. We can start with how a comment on Reddit gave me the idea to pursue this career. As someone without a college degree I was feeling stuck at the time. The comment was quite illuminating and I immediately started to google around for resources. The course I found started with HTML, moved to CSS, then to JavaScript, and then just moved right into PHP effortlessly. At the time I genuinely had no idea this robust community existed. I spent hours in different Starbucks on break at my job or in between guitar lessons I was teaching on my own trying to learn this. Finally, when I went to this internship/boot camp thingy called LAMP Camp (theres a term that isn't used all that much) I found out about AtlantaPHP. We went down one night for the meetup and a whole world opened up to me.</p>
+
+<h4>User Groups, Conferences, Twitter</h4>
+
+<p>Atlanta PHP showed me that there were <em>dozens</em> of people doing the same thing I was looking to do. It showed me companies that employed people, and gave me the first real sense of community. All because the heartbeats of that community, Chris and Tammy Spruck, made the effort to create a space for the community. From this one meetup that took place on the third Thursday of each month I landed a job, and became a co-organizer for AtlantaPHP. I also got my first experience with public speaking here.</p>
+
+<p>From Atlanta PHP I learned about the larger community at a conference called Sunshine PHP. What a blast that was. Thats where I met some of the big names of the community and finally felt like I found a place in the community. I tweeted my little fingers off and won one of those big elephpants that I then had to carry through the airport. From Sunshine PHP I had the opportunity to attend conferences such as Midwest PHP, Cascadia PHP, Lonestar PHP, Longhorn PHP, and PHP World as an attendee, session speaker, and keynote speaker. I was even dumb enough to organize a conference in Nashville called Southeast PHP.</p>
+
+<p>When I moved to Nashville for work, the first thing I did was figure out when the Nashville PHP group met so I would have some sort of community. It made everything so much easier. And for the people who didn't live in Nashville I was able to stay connected via Twitter. Back when Twitter sucked, but like it sucked in a cute little engine that could kind of sucked. Not today's shitshow.</p>
+
+<p>Doors opened to me because of my organizing efforts, my speaking efforts, and my twitter habits. I have always said my favorite part of a conference isn't the sessions, but its the time I get to spend with friends I dont get to see often and the new ones I'd make at the conference.</p>
+
+<h4>I have friends everywhere</h4>
+
+<p>I know the meaning of the phrase "I have friends everywhere" isn't how I'm using but whatever Im co-opting it. As a die-hard Star Wars fan I can do that.</p>
+
+<p>I used to joke that if I had a real life wedding my side of the venue would look like a PHP conference. The community is made up of some of the most wonderful humans I can think of. These are people who have helped me and I have in turned done my best help when I can.</p>
+
+<p>I'm incredibly lucky to have crossed paths with the people who make this community. People like Johnathan Sundquist and Mike Willbanks, OG organizers of Midwest PHP. Alena Holligan and Korvin Szanto out in Portland, Adam Culp in Miami, Bill Condo somewhere in Ohio, Ben Ramsey just like 20 minutes away but we only see each other at conferences. Jason McCreary up in Louisville, Emily Stamey out in NC, Phil Sturgeon out in some forest in England, Ben Edmunds in the middle of absolute nowhere Georgia, Yaz "Ninja Parade" Jallad who I still havent met but he critiques my photos when I post them, Jeremy Ward up in the arctic tundra of Minnesota, Matt Stauffer keeping it real in Atlanta, Sara Golemon who gave us a look into the core, Joe Ferguson in Memphis, Ed Finkler in Indiana, MWOP in one of the Dakotas, Matt Brown up in NYC, Daniel Cousineau who is maybe in NYC but maybe Texas, and Brett Florio who at one point was doing the RV thing. Jonathan Wage and his tractor when he lived here in Tennesse and Elizabeth Smith who bragged about living in a place with horse tie-ups at Wal-Mart. I'd be remiss not to call out Chris Hartjes and when we hug I get a face full of his chest. I finally got to meet Andreas Heigl in Portland a few years back, and crossed paths a few times with Josh Holmes, who holds down Seattle for us. Michael Moussa, who gave me a tour of Miami on a bike with Kat Zein, and Jeremy Mikola who gave us PHP Jeopardy and years of amazing memories. Scott Keck-Warren who has turned into a force for teaching, Sammy Kaye Powers who is genuinely one of the nicest people I've met, and both John Congdon and Eric Van Johnson who keeps the lights on for <a href="https://phparch.com">PHP Architect</a>. I truly have friends everywhere, and thats not even like a quarter of the people I've met. If I were to list everyone I've ever met, I'd need like a day to think and this page would scroll forever and ever and ever and ever and ever.</p>
+
+<p>Most importantly I had the absolute pleasure of knowing Ryan Weaver, and what a force he was.</p>
+
+<p>The best part though is that these friendships have evolved beyond the code and the community. PHP was the common bond for us to come together. Among some of those people I've found a love of teaching, photography, cycling, weight lifting, reading, drinking, more drinking, day drinking, night drinking, morning drinking, conference drinking, taking over the un-conference room to do Slide Deck Roulette, raising money when someone needed help, and having a couch to crash on when I decide that I am going to NYC for 24 hours to go to a party in Manhattan. These are the memories I cherish, these are the memories I am gratiful for.</p>
+
+<h4>We will always need community</h4>
+
+<p>As we all retreat into our silos with Claude or Codex, the thing that stands out to me most is that community is also changing. We lost a lot of good things during Covid such as meetup groups and conferences, but we wont lose the friends we made a long the way. And for that I am beyond grateful.</p>
+        </div>
+
+                    <section id="webmentions" class="hidden mt-16 pt-10 border-t border-gray-100 dark:border-gray-900"
+         data-targets="https://matthewtrask.com/blog/the-php-friends-we-made-along-the-way https://www.matthewtrask.com/blog/the-php-friends-we-made-along-the-way" aria-label="Reactions from the web">
+
+    <div data-wm="likes" class="hidden mb-8">
+        <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-3">
+            <span data-wm-count></span> likes
+        </h2>
+        <div data-wm-list class="flex flex-wrap gap-1.5"></div>
+    </div>
+
+    <div data-wm="reposts" class="hidden mb-8">
+        <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-3">
+            <span data-wm-count></span> reposts
+        </h2>
+        <div data-wm-list class="flex flex-wrap gap-1.5"></div>
+    </div>
+
+    <div data-wm="replies" class="hidden mb-8">
+        <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-5">
+            <span data-wm-count></span> replies
+        </h2>
+        <ol data-wm-list class="space-y-6"></ol>
+    </div>
+
+    <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400">
+        Share this post on
+        <a href="https://bsky.app/intent/compose?text=The+PHP+friends+we+made+along+the+way+https%3A%2F%2Fmatthewtrask.com%2Fblog%2Fthe-php-friends-we-made-along-the-way" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">Bluesky</a>
+        or
+        <a href="https://phpc.social/share?text=The+PHP+friends+we+made+along+the+way+https%3A%2F%2Fmatthewtrask.com%2Fblog%2Fthe-php-friends-we-made-along-the-way" class="text-cyan-600 dark:text-cyan-400 hover:underline underline-offset-2">Mastodon</a>,
+        and likes, reposts and replies show up here.
+    </p>
+</section>
+
+<script>
+(function () {
+    const root = document.getElementById('webmentions');
+    if (!root) return;
+
+    const params = new URLSearchParams({ 'per-page': '200', 'sort-dir': 'up' });
+    root.dataset.targets.split(' ').forEach((t) => params.append('target[]', t));
+
+    const network = (url) => {
+        try {
+            const host = new URL(url).hostname;
+            if (host.endsWith('bsky.app') || host.endsWith('brid.gy')) return 'Bluesky';
+            return 'Mastodon';
+        } catch (e) { return ''; }
+    };
+
+    const avatar = (entry, size) => {
+        const author = entry.author || {};
+        const link = document.createElement('a');
+        link.href = author.url || entry.url;
+        link.title = (author.name || 'Someone') + (network(entry.url) ? ' on ' + network(entry.url) : '');
+        link.rel = 'nofollow noopener';
+        link.className = 'block flex-shrink-0';
+
+        if (author.photo) {
+            const img = document.createElement('img');
+            img.src = author.photo;
+            img.alt = author.name || '';
+            img.loading = 'lazy';
+            img.width = size;
+            img.height = size;
+            img.className = 'rounded-full bg-gray-200 dark:bg-gray-800 object-cover';
+            img.style.width = img.style.height = size + 'px';
+            link.appendChild(img);
+        } else {
+            link.textContent = (author.name || '?').charAt(0).toUpperCase();
+            link.className += ' rounded-full bg-gray-200 dark:bg-gray-800 text-gray-600 dark:text-gray-300 font-mono text-[12px] flex items-center justify-center';
+            link.style.width = link.style.height = size + 'px';
+        }
+        return link;
+    };
+
+    const fill = (key, entries, render) => {
+        if (!entries.length) return false;
+        const block = root.querySelector(`[data-wm="${key}"]`);
+        block.querySelector('[data-wm-count]').textContent = entries.length;
+        const list = block.querySelector('[data-wm-list]');
+        entries.forEach((e) => list.appendChild(render(e)));
+        block.classList.remove('hidden');
+        return true;
+    };
+
+    const reply = (entry) => {
+        const author = entry.author || {};
+        const li = document.createElement('li');
+        li.className = 'flex gap-3';
+        li.appendChild(avatar(entry, 36));
+
+        const body = document.createElement('div');
+        body.className = 'min-w-0';
+
+        const meta = document.createElement('p');
+        meta.className = 'font-mono text-[12px] text-gray-500 dark:text-gray-400 mb-1';
+        const name = document.createElement('a');
+        name.href = author.url || entry.url;
+        name.rel = 'nofollow noopener';
+        name.className = 'text-gray-900 dark:text-gray-100 font-medium hover:underline underline-offset-2';
+        name.textContent = author.name || 'Someone';
+        meta.appendChild(name);
+
+        const when = entry.published || entry['wm-received'];
+        const source = document.createElement('a');
+        source.href = entry.url;
+        source.rel = 'nofollow noopener';
+        source.className = 'hover:underline underline-offset-2';
+        source.textContent = ' · ' + network(entry.url) + (when ? ' · ' + new Date(when).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : '');
+        meta.appendChild(source);
+
+        const text = document.createElement('p');
+        text.className = 'font-serif text-[15px] text-gray-800 dark:text-gray-200 leading-relaxed break-words';
+        text.textContent = (entry.content && entry.content.text) || '';
+
+        body.appendChild(meta);
+        body.appendChild(text);
+        li.appendChild(body);
+        return li;
+    };
+
+    fetch('https://webmention.io/api/mentions.jf2?' + params.toString())
+        .then((r) => (r.ok ? r.json() : { children: [] }))
+        .then((data) => {
+            const seen = new Set();
+            const items = (data.children || []).filter((e) => {
+                const id = e['wm-source'] || e.url;
+                if (seen.has(id)) return false;
+                seen.add(id);
+                return true;
+            });
+            const by = (prop) => items.filter((e) => e['wm-property'] === prop);
+
+            const shown = [
+                fill('likes', by('like-of'), (e) => avatar(e, 28)),
+                fill('reposts', by('repost-of'), (e) => avatar(e, 28)),
+                fill('replies', by('in-reply-to').concat(by('mention-of')), reply),
+            ].some(Boolean);
+
+            if (shown) root.classList.remove('hidden');
+        })
+        .catch(() => {});
+})();
+</script>
+        
+        <nav class="mt-20 pt-10 border-t border-gray-200 dark:border-gray-800">
+        <h2 class="font-mono text-[12px] text-gray-500 dark:text-gray-400 tracking-wide mb-2">
+            keep reading
+        </h2>
+                    <article class="py-4">
+    <a href="https://matthewtrask.com/blog/it-only-takes-a-little-to-move-up" class="group flex items-baseline gap-5 sm:gap-8 -mx-2 px-2 rounded transition-colors duration-100 hover:bg-white dark:hover:bg-gray-900/60">
+        <time class="font-mono text-[11px] text-gray-500 dark:text-gray-400 tabular-nums flex-shrink-0 w-[70px]">
+            Mar 2026
+        </time>
+        <div class="flex-1">
+            <span class="text-[15px] text-gray-700 dark:text-gray-300 group-hover:text-gray-950 dark:group-hover:text-gray-50 transition-colors duration-100 leading-snug block">
+                It Only Takes A Little To Move Up A Lot.
+            </span>
+                            <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 block mt-1 leading-relaxed">
+                    2m read
+                </span>
+                    </div>
+    </a>
+</article>
+                    <article class="py-4">
+    <a href="https://matthewtrask.com/blog/looking-back-on-2026" class="group flex items-baseline gap-5 sm:gap-8 -mx-2 px-2 rounded transition-colors duration-100 hover:bg-white dark:hover:bg-gray-900/60">
+        <time class="font-mono text-[11px] text-gray-500 dark:text-gray-400 tabular-nums flex-shrink-0 w-[70px]">
+            Dec 2026
+        </time>
+        <div class="flex-1">
+            <span class="text-[15px] text-gray-700 dark:text-gray-300 group-hover:text-gray-950 dark:group-hover:text-gray-50 transition-colors duration-100 leading-snug block">
+                Looking back on 2026
+            </span>
+                            <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 block mt-1 leading-relaxed">
+                    14m read
+                </span>
+                    </div>
+    </a>
+</article>
+                    <article class="py-4">
+    <a href="https://matthewtrask.com/blog/a-few-weeks-with-the-oura-ring" class="group flex items-baseline gap-5 sm:gap-8 -mx-2 px-2 rounded transition-colors duration-100 hover:bg-white dark:hover:bg-gray-900/60">
+        <time class="font-mono text-[11px] text-gray-500 dark:text-gray-400 tabular-nums flex-shrink-0 w-[70px]">
+            Oct 2026
+        </time>
+        <div class="flex-1">
+            <span class="text-[15px] text-gray-700 dark:text-gray-300 group-hover:text-gray-950 dark:group-hover:text-gray-50 transition-colors duration-100 leading-snug block">
+                A few weeks with the Oura Ring and my visit to the Mayo Clinic
+            </span>
+                            <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 block mt-1 leading-relaxed">
+                    7m read
+                </span>
+                    </div>
+    </a>
+</article>
+            </nav>
+
+    </article>
+</main>
+
+
+<footer class="border-t border-gray-100 dark:border-gray-900 mt-24">
+    <div class="max-w-3xl mx-auto px-6 py-8 space-y-4">
+        <div class="flex justify-between items-center">
+            <span class="font-mono text-xs text-gray-500 dark:text-gray-400">
+                &copy; 2026 Matthew Trask
+            </span>
+            <div class="flex items-center gap-4 font-mono text-xs">
+                <a href="https://github.com/matthewtrask" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">github</a>
+                <a href="https://bsky.app/profile/matthewtrask.com" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">bluesky</a>
+                <a href="https://phpc.social/@matthewtrask" rel="me" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">mastodon</a>
+                <a href="https://www.linkedin.com/in/matthew-trask/" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">linkedin</a>
+                <a href="/feeds" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">rss</a>
+            </div>
+        </div>
+        <div class="flex items-center gap-4 font-mono text-xs">
+            <a href="/now" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/now</a>
+            <a href="/uses" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/uses</a>
+            <a href="/colophon" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/colophon</a>
+            <a href="/resume" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">/resume</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const html = document.documentElement;
+
+    themeToggle?.addEventListener('click', () => {
+        html.classList.toggle('dark');
+        localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+</script>
+</body>
+</html>
