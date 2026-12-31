@@ -35,6 +35,12 @@
     <meta name="twitter:title" content="{{ $page->title ? $page->title . ' | ' . $page->siteName : $page->siteName }}">
     <meta name="twitter:description" content="{{ $page->description ?? $page->siteDescription }}">
 
+    {{-- IndieWeb: identity links (webmention.io sign-in, Mastodon verification) and the webmention endpoint --}}
+    <link rel="me" href="https://github.com/matthewtrask">
+    <link rel="me" href="https://bsky.app/profile/matthewtrask.com">
+    <link rel="me" href="https://phpc.social/@matthewtrask">
+    <link rel="webmention" href="https://webmention.io/matthewtrask.com/webmention">
+
     {{-- RSS autodiscovery — feed readers pick this up automatically --}}
     <link rel="alternate" type="application/rss+xml" title="{{ $page->siteName }}" href="{{ $page->baseUrl }}/blog/feed.xml">
 
@@ -126,6 +132,7 @@
             <div class="flex items-center gap-4 font-mono text-xs">
                 <a href="https://github.com/matthewtrask" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">github</a>
                 <a href="https://bsky.app/profile/matthewtrask.com" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">bluesky</a>
+                <a href="https://phpc.social/@matthewtrask" rel="me" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">mastodon</a>
                 <a href="https://www.linkedin.com/in/matthew-trask/" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">linkedin</a>
                 <a href="/feeds" class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 transition-colors">rss</a>
             </div>

@@ -16,7 +16,9 @@ return [
             'sort' => '-date',
             'path' => 'blog/{filename}',
             'filter' => function ($item) {
-                return $item->published !== false;
+                // Local builds (npm run watch) also show `preview: true` drafts at their
+                // normal /blog URL. Production builds never include unpublished posts.
+                return $item->published !== false || (! $item->production && $item->preview === true);
             },
         ],
         // Unpublished posts with `preview: true`, copied in by SyncPreviewPosts.
