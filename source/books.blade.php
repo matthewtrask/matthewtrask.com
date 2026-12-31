@@ -13,49 +13,45 @@ description: Books I've read — a running index for myself and anyone curious.
             <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-2">A running index — for me, and for anyone curious.</p>
         </div>
 
+        @php
+            // Add a book by appending an entry. Set 'status' to 'reading' or 'read';
+            // 'author' and 'genre' are optional.
+            $books = [
+                ['title' => '1776', 'author' => 'David McCullough', 'status' => 'reading'],
+                ['title' => 'Staff Engineer', 'author' => 'Will Larson', 'status' => 'reading'],
+                ['title' => 'Almost Everything: Notes on Hope', 'author' => 'Anne Lamott', 'genre' => 'Non-fiction', 'status' => 'read'],
+                ['title' => 'Bird by Bird', 'author' => 'Anne Lamott', 'genre' => 'Non-fiction', 'status' => 'read'],
+            ];
+
+            $sections = [
+                'reading' => 'Currently Reading',
+                'read'    => 'Read',
+            ];
+        @endphp
+
         <div class="space-y-14 max-w-2xl">
 
-            <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">Currently Reading</h2>
-                <div class="space-y-5">
+            @foreach ($sections as $status => $heading)
+                @php $list = array_filter($books, fn ($book) => ($book['status'] ?? 'read') === $status); @endphp
 
-                    <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[60px] flex-shrink-0 mt-0.5">reading</span>
-                        <div>
-                            <p class="font-serif text-[17px] text-gray-900 dark:text-gray-100"><em>1776</em></p>
-                            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-1">David McCullough</p>
+                @if (count($list))
+                    <section>
+                        <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">{{ $heading }}</h2>
+                        <div class="space-y-5">
+                            @foreach ($list as $book)
+                                <div>
+                                    <p class="font-serif text-[17px] text-gray-900 dark:text-gray-100"><em>{{ $book['title'] }}</em></p>
+                                    @if (! empty($book['author']) || ! empty($book['genre']))
+                                        <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-1">
+                                            {{ implode(' · ', array_filter([$book['author'] ?? null, $book['genre'] ?? null])) }}
+                                        </p>
+                                    @endif
+                                </div>
+                            @endforeach
                         </div>
-                    </div>
-
-                    <div class="flex gap-6">
-                        <span class="font-mono text-[12px] text-gray-500 dark:text-gray-400 w-[60px] flex-shrink-0 mt-0.5">reading</span>
-                        <div>
-                            <p class="font-serif text-[17px] text-gray-900 dark:text-gray-100"><em>Staff Engineer</em></p>
-                            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-1">Will Larson</p>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-            <section>
-                <h2 class="font-mono text-[11px] uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-6">Read</h2>
-                <div class="space-y-5">
-
-                    <div class="flex gap-6">
-                        <div>
-                            <p class="font-serif text-[17px] text-gray-900 dark:text-gray-100"><em>Almost Everything - Notes On Hope</em></p>
-                            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-1">Anne Lamott</p>
-                            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-1">Non-fiction</p>
-                        </div>
-                        <div>
-                            <p class="font-serif text-[17px] text-gray-900 dark:text-gray-100"><em>Bird By Bird</em></p>
-                            <p class="font-mono text-[12px] text-gray-500 dark:text-gray-400 mt-1">Non-fiction</p>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
+                    </section>
+                @endif
+            @endforeach
 
         </div>
 
